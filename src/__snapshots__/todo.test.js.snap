@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`summarizeTasks reports counts and titles in the original order 1`] = `
+{
+  "active": 1,
+  "done": 1,
+  "titles": [
+    "Написать тесты",
+    "Прочитать ТЗ",
+  ],
+  "total": 2,
+}
+`;
